@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-TEST PAI SD — Penilaian PAI &amp; Budi Pekerti Sekolah Dasar</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header / Navbar -->
+    <header class="topbar" id="topbar">
+      <div class="container topbar-inner">
+        <div class="brand" id="brandLogoBtn" role="button" tabindex="0" title="Kembali ke Beranda">
+          <div class="brand-logos" aria-hidden="true">
+            <img src="assets/logo-sdn1-cineumbeuy.jpg" alt="Logo SD Negeri 1 Cineumbeuy" class="school-logo-img" />
+            <div class="brand-icon">
+              <!-- Custom SVG Logo: Al-Qur'an + Pendidikan + Bintang Islami -->
+              <svg viewBox="0 0 64 64" width="40" height="40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#paiGrad)" />
+                <path d="M32 10L36.5 19.5L46 15L41.5 24.5L51 29L41.5 33.5L46 43L36.5 38.5L32 48L27.5 38.5L18 43L22.5 33.5L13 29L22.5 24.5L18 15L27.5 19.5L32 10Z" fill="#FFFFFF" fill-opacity="0.14"/>
+                <path d="M32 13L47 20L32 27L17 20L32 13Z" fill="#FDE68A" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M44 21.5V28" stroke="#FDE68A" stroke-width="2" stroke-linecap="round"/>
+                <path d="M16 32C16 30.3431 17.3431 29 19 29H29C30.6569 29 32 30.3431 32 32V48C30.5 46.8 28.5 46.2 26 46.2H19C17.3431 46.2 16 44.8569 16 43.2V32Z" fill="#FFFFFF"/>
+                <path d="M48 32C48 30.3431 46.6569 29 45 29H35C33.3431 29 32 30.3431 32 32V48C33.5 46.8 35.5 46.2 38 46.2H45C46.6569 46.2 48 44.8569 48 43.2V32Z" fill="#EFF6FF"/>
+                <path d="M32 31V48" stroke="#1D4ED8" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M20 35H28M20 39H28M36 35H44M36 39H44" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round"/>
+                <defs>
+                  <linearGradient id="paiGrad" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#2563EB"/>
+                    <stop offset="1" stop-color="#0284C7"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+          </div>
+          <div class="brand-text">
+            <div class="brand-title">E-TEST PAI SD</div>
+            <div class="brand-subtitle" id="headerSchoolName">SD Negeri 1 Cineumbeuy • Penilaian PAI-BP</div>
+          </div>
+        </div>
+
+        <nav class="topbar-actions" id="topbarActions">
+          <button type="button" class="btn btn-ghost btn-sm" id="btnNavGuide">
+            <span class="icon-inline">📘</span> Petunjuk
+          </button>
+          <button type="button" class="btn btn-outline-primary btn-sm" id="btnNavStudent">
+            <span class="icon-inline">🎒</span> Login Siswa
+          </button>
+          <button type="button" class="btn btn-primary btn-sm" id="btnNavAdmin">
+            <span class="icon-inline">👨‍🏫</span> Login Guru / Admin
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main View Container -->
+    <main class="main-content" id="mainContent">
+      <div class="container">
+        <div class="loading-box">Memuat aplikasi E-TEST PAI SD...</div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>E-TEST PAI SD</strong> — Aplikasi Penilaian Pendidikan Agama Islam &amp; Budi Pekerti Jenjang Sekolah Dasar
+        </div>
+        <div class="footer-meta">
+          <span class="db-badge" id="dbModeBadge">Menghubungkan database...</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Global Modal Container -->
+  <div class="modal-backdrop hidden" id="modalBackdrop" role="dialog" aria-modal="true">
+    <div class="modal-card" id="modalCard">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modalTitle">Judul</h3>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Tutup">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer" id="modalFooter"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="js/seed.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/xlsx-export.js"></script>
+  <script src="js/import-questions.js"></script>
+  <script src="js/student.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
